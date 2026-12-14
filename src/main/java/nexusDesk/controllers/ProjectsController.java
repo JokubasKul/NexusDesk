@@ -27,6 +27,10 @@ public class ProjectsController {
     @FXML
     private VBox projectsList;
 
+    public VBox getProjectsList() {
+        return projectsList;
+    }
+
     private final ProjectDatabase projectDatabase = new ProjectDatabase();
     private final OptionDatabase optionDatabase = new OptionDatabase();
 

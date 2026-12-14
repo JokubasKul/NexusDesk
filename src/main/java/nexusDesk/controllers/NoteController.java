@@ -36,6 +36,19 @@ public class NoteController {
     @FXML
     private TextArea noteContent;
 
+    public Label getNoteTitle() {
+        return noteTitle;
+    }
+    public HBox getTitleBox() {
+        return titleBox;
+    }
+    public TextArea getNoteContent() {
+        return noteContent;
+    }
+    public Button getEditTitleButton() {
+        return editTitleButton;
+    }
+
     private Note note;
     private final NoteDatabase noteDatabase = new NoteDatabase();
     private final OptionDatabase optionDatabase = new OptionDatabase();

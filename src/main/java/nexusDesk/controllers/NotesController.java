@@ -30,6 +30,10 @@ public class NotesController {
     @FXML
     private VBox notesList;
 
+    public VBox getNotesList() {
+        return notesList;
+    }
+
     private final NoteDatabase noteDatabase = new NoteDatabase();
     private final OptionDatabase optionDatabase = new OptionDatabase();
 

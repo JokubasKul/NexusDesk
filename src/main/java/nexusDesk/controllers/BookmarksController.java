@@ -29,6 +29,10 @@ public class BookmarksController {
     @FXML
     private VBox bookmarksList;
 
+    public VBox getBookmarksList() {
+        return bookmarksList;
+    }
+
     private final BookmarkDatabase bookmarkDatabase = new BookmarkDatabase();
     private final OptionDatabase optionDatabase = new OptionDatabase();
 

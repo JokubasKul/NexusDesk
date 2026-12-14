@@ -13,7 +13,13 @@ public class DatabaseConnection {
      * Makes the connection to the database
      */
     public static Connection connect() throws SQLException {
-        Connection conn = DriverManager.getConnection(URL);
+
+        String url = System.getProperty(
+                "nexusdesk.db.url",
+                "jdbc:sqlite:NexusDesk.db"
+        );
+
+        Connection conn = DriverManager.getConnection(url);
 
         try (Statement stmt = conn.createStatement()) {
             stmt.execute("PRAGMA foreign_keys = ON;");
@@ -144,9 +150,9 @@ public class DatabaseConnection {
     }
 
     public static void main(String[] args){
-        execute("""
-                
-                """);
-
+        //execute("""
+        //
+        //        """);
+        printTable("colours");
     }
 }

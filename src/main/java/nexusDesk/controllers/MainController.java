@@ -15,6 +15,10 @@ public class MainController {
     @FXML
     public StackPane mainContent;
 
+    public StackPane getMainContent() {
+        return mainContent;
+    }
+
     /**
      * Opens ProjectsView.fxml
      */

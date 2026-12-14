@@ -270,7 +270,7 @@ public class ConvertersController {
      * Formats the results
      * @param value the value that is being formated
      */
-    private String formatResult(double value) {
+    public String formatResult(double value) {
 
         if (value == (long) value) {
             return String.valueOf((long) value);
@@ -287,7 +287,7 @@ public class ConvertersController {
      * @param value the value that is being converted
      * @param to the unit that it is being converted to
      */
-    private double convertLength(double value, String from, String to) {
+    public double convertLength(double value, String from, String to) {
 
         double meters;
 
@@ -342,7 +342,7 @@ public class ConvertersController {
      * @param value the value that is being converted
      * @param to the unit that it is being converted to
      */
-    private double convertWeight(double value, String from, String to) {
+    public double convertWeight(double value, String from, String to) {
 
         double kilograms;
 
@@ -383,7 +383,7 @@ public class ConvertersController {
      * @param value the value that is being converted
      * @param to the unit that it is being converted to
      */
-    private double convertTemperature(double value, String from, String to) {
+    public double convertTemperature(double value, String from, String to) {
 
         double celsius;
 
@@ -416,7 +416,7 @@ public class ConvertersController {
      * @param value the value that is being converted
      * @param to the unit that it is being converted to
      */
-    private double convertTime(double value, String from, String to) {
+    public double convertTime(double value, String from, String to) {
 
         double seconds;
 
@@ -453,7 +453,7 @@ public class ConvertersController {
      * @param value the value that is being converted
      * @param to the unit that it is being converted to
      */
-    private double convertDataSize(double value, String from, String to) {
+    public double convertDataSize(double value, String from, String to) {
 
         // 1 KB = 1024 bytes
         // 1 MB = 1024 KB
@@ -499,7 +499,7 @@ public class ConvertersController {
      * @param value the value that is being converted
      * @param to the unit that it is being converted to
      */
-    private double convertSpeed(double value, String from, String to) {
+    public double convertSpeed(double value, String from, String to) {
 
         double metersPerSecond;
 

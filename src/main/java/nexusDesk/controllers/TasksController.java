@@ -49,6 +49,19 @@ public class TasksController {
     @FXML
     private BorderPane taskDetails;
 
+    public VBox getTasksList() {
+        return tasksList;
+    }
+    public BorderPane getTaskDetails() {
+        return taskDetails;
+    }
+    public Label getTaskSectionTitle() {
+        return taskSectionTitle;
+    }
+    public HBox getTitleBox() {
+        return titleBox;
+    }
+
     private StackPane mainContent;
     public void setMainContent(StackPane mainContent) {
         this.mainContent = mainContent;
