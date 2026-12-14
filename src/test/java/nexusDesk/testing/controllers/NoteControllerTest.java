@@ -118,7 +118,6 @@ class NoteControllerTest extends DatabaseTestSetup {
             return null;
         });
 
-        // Wait for the 500ms PauseTransition to save the content.
         Thread.sleep(800);
 
         Note savedNote = noteDatabase.getAllNotes().get(0);
