@@ -6,6 +6,8 @@ import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
 import javafx.scene.layout.StackPane;
 
+import java.util.Locale;
+
 /**
  * Functionality of Converters module
  */
@@ -276,9 +278,10 @@ public class ConvertersController {
             return String.valueOf((long) value);
         }
 
-        return String.format("%.6f", value)
+        return String.format(Locale.US, "%.6f", value)
                 .replaceAll("0+$", "")
-                .replaceAll("\\.$", "");
+                .replaceAll("\\.$", "")
+                .replace(".", ",");
     }
 
     /**
